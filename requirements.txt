@@ -1,3 +1,4 @@
 anthropic
 chromadb
 streamlit
+pysqlite3-binary
